@@ -1,0 +1,38 @@
+
+body{
+    background-color: bisque;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 70vh;           
+    margin: 0;
+
+}
+h1 {
+    padding: 3%;
+    font-size: 400% ;
+}
+
+.conteiner {
+    text-align: center;
+    background-color: aqua;
+}
+
+form {
+    padding: 3%;
+   background-color: white;
+}
+input {
+    font-size: 300%;
+    color: white;
+    background-color: green;
+}
+
+input:hover {
+    background-color: rgb(101, 184, 18);
+}
+.textphp {
+    padding: 10%;
+    font-size: 300%;
+    background: white;
+}
